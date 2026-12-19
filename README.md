@@ -6,16 +6,7 @@ Aplicación Android nativa en español. Paquete `com.despertar.app`, Android 8.0
 
 El flujo [build-apk.yml](.github/workflows/build-apk.yml) se activa con un push o manualmente desde **Actions → Despertar APK → Run workflow** cuando esté disponible en la rama predeterminada. Tras una ejecución correcta, descarga **Despertar-APK** en Artifacts, descomprime el archivo e instala `app-debug.apk`. Es una variante de depuración.
 
-Para conservar los datos al actualizar, configura antes de la primera instalación los cuatro secretos del repositorio en **Settings → Secrets and variables → Actions**.
-
-| Secreto | Contenido |
-| --- | --- |
-| KEYSTORE_B64 | Almacén de claves en base64, sin saltos de línea |
-| KEYSTORE_PASSWORD | Contraseña del almacén |
-| KEY_ALIAS | Alias de la clave |
-| KEY_PASSWORD | Contraseña de la clave |
-
-Usa una clave dedicada a estas pruebas y guarda una copia segura. Si falta un secreto se usa la firma debug del entorno, que puede variar entre ejecuciones. Android rechaza una actualización con otra firma. Antes de desinstalar, exporta los datos. El flujo temporal elimina el almacén al acabar. Protege los cambios al flujo y al código de compilación cuando uses secretos.
+El APK usa la firma de depuración predeterminada de Android. La clave puede cambiar entre ejecuciones de GitHub Actions. Si Android rechaza la actualización por una firma distinta, exporta tus datos desde Ajustes antes de desinstalar la versión anterior. Después de instalar el nuevo APK, restaura la copia.
 
 Para una compilación local instala JDK 21, Gradle 8.11.1 y el SDK de Android. Indica la ubicación del SDK mediante ANDROID_HOME o local.properties. Desde la raíz, con las licencias del SDK aceptadas, usa
 

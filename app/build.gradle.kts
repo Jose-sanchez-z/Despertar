@@ -6,9 +6,6 @@ plugins {
     alias(libs.plugins.ksp)
 }
 
-val signing = listOf("KEYSTORE_FILE", "KEYSTORE_PASSWORD", "KEY_ALIAS", "KEY_PASSWORD")
-    .associateWith { System.getenv(it).orEmpty() }
-
 android {
     namespace = "com.despertar.app"
     compileSdk = 35
@@ -19,15 +16,6 @@ android {
         targetSdk = 35
         versionCode = 2
         versionName = "1.1"
-    }
-    if (signing.values.all { it.isNotBlank() }) {
-        val stable = signingConfigs.create("stable") {
-            storeFile = file(signing.getValue("KEYSTORE_FILE"))
-            storePassword = signing.getValue("KEYSTORE_PASSWORD")
-            keyAlias = signing.getValue("KEY_ALIAS")
-            keyPassword = signing.getValue("KEY_PASSWORD")
-        }
-        buildTypes.getByName("debug").signingConfig = stable
     }
     buildFeatures { compose = true }
     compileOptions {

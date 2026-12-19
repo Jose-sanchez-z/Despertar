@@ -22,10 +22,14 @@ jobs:
       - name: Preparar Android 35
         shell: bash
         run: |
+          SDKMANAGER="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          if [[ ! -x "$SDKMANAGER" ]]; then
+            SDKMANAGER="$(command -v sdkmanager)"
+          fi
           set +o pipefail
-          yes | sdkmanager --licenses > /dev/null
+          yes | "$SDKMANAGER" --licenses > /dev/null
           set -o pipefail
-          sdkmanager "platforms;android-35" "build-tools;35.0.0"
+          "$SDKMANAGER" "platforms;android-35" "build-tools;35.0.0"
       - name: Validar Biblia local
         run: python3 tools/validate_bible.py
       - name: Pruebas JVM
@@ -37,23 +41,7 @@ jobs:
           path: app/schemas/
           if-no-files-found: error
       - name: Construir APK
-        shell: bash
-        env:
-          KEYSTORE_B64: ${{ secrets.KEYSTORE_B64 }}
-          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
-          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
-          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
-        run: |
-          if [[ -n "$KEYSTORE_B64" && -n "$KEYSTORE_PASSWORD" && -n "$KEY_ALIAS" && -n "$KEY_PASSWORD" ]]; then
-            umask 077
-            export KEYSTORE_FILE="$(mktemp "$RUNNER_TEMP/despertar.XXXXXX")"
-            trap 'rm -f "$KEYSTORE_FILE"' EXIT
-            printf '%s' "$KEYSTORE_B64" | base64 --decode > "$KEYSTORE_FILE"
-          else
-            echo "::warning::Sin los cuatro secretos se usa la firma debug del runner."
-          fi
-          unset KEYSTORE_B64
-          gradle assembleDebug --no-daemon
+        run: gradle assembleDebug --no-daemon
       - uses: actions/upload-artifact@v4
         with:
           name: Despertar-APK

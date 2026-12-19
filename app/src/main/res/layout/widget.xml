@@ -1,0 +1,5 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#162031">
+    <ImageView android:id="@+id/card" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:contentDescription="Abrir lectura"/>
+    <TextView android:id="@+id/open" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="30dp" android:layout_marginBottom="30dp" android:contentDescription="Leer en Despertar"/>
+    <TextView android:id="@+id/next" android:layout_width="44dp" android:layout_height="40dp" android:layout_gravity="end|bottom" android:gravity="center" android:background="#90000000" android:textColor="#FFFFFF" android:textSize="22sp" android:text="↻" android:contentDescription="Siguiente frase"/>
+</FrameLayout>

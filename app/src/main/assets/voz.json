@@ -1,0 +1,1255 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "text": "La alarma suena una vez. La decisión se oye todo el día.",
+   "category": "DISCIPLINA",
+   "question": false
+  },
+  {
+   "text": "Tu agenda revela a qué le entregaste tu palabra.",
+   "category": "DISCIPLINA",
+   "question": false
+  },
+  {
+   "text": "La primera repetición rompe una promesa de abandono.",
+   "category": "DISCIPLINA",
+   "question": false
+  },
+  {
+   "text": "Deja preparado esta noche el comienzo que mañana te dará pereza.",
+   "category": "DISCIPLINA",
+   "question": false
+  },
+  {
+   "text": "Lo que toleras cada lunes acaba escribiendo tu año.",
+   "category": "DISCIPLINA",
+   "question": false
+  },
+  {
+   "text": "La constancia también sabe trabajar con sueño y a media velocidad.",
+   "category": "DISCIPLINA",
+   "question": false
+  },
+  {
+   "text": "Empieza por la página que has esquivado tres días.",
+   "category": "DISCIPLINA",
+   "question": false
+  },
+  {
+   "text": "Cada excepción necesita una fecha de regreso.",
+   "category": "DISCIPLINA",
+   "question": false
+  },
+  {
+   "text": "Tienes tiempo para lo que proteges de las interrupciones.",
+   "category": "DISCIPLINA",
+   "question": false
+  },
+  {
+   "text": "Haz una cosa difícil antes de negociar contigo.",
+   "category": "DISCIPLINA",
+   "question": false
+  },
+  {
+   "text": "El esfuerzo sin descanso acaba cobrándose el siguiente intento.",
+   "category": "DISCIPLINA",
+   "question": false
+  },
+  {
+   "text": "Termina la tarea que sigue abierta en tu cabeza.",
+   "category": "DISCIPLINA",
+   "question": false
+  },
+  {
+   "text": "Cuando falte ánimo, baja la cuota y cumple.",
+   "category": "DISCIPLINA",
+   "question": false
+  },
+  {
+   "text": "Tu mesa puede facilitarte el próximo acto de valor.",
+   "category": "DISCIPLINA",
+   "question": false
+  },
+  {
+   "text": "La disciplina empieza cuando el entusiasmo entrega las llaves.",
+   "category": "DISCIPLINA",
+   "question": false
+  },
+  {
+   "text": "Una hora sin pantalla puede devolverte un proyecto entero.",
+   "category": "DISCIPLINA",
+   "question": false
+  },
+  {
+   "text": "Quien ensaya excusas también se vuelve experto.",
+   "category": "DISCIPLINA",
+   "question": false
+  },
+  {
+   "text": "A fuerza de aplazar cinco minutos se te va la mañana.",
+   "category": "DISCIPLINA",
+   "question": false
+  },
+  {
+   "text": "Guarda pruebas de tu esfuerzo para los días de duda.",
+   "category": "DISCIPLINA",
+   "question": false
+  },
+  {
+   "text": "La práctica mediocre de hoy supera al ensayo perfecto imaginado.",
+   "category": "DISCIPLINA",
+   "question": false
+  },
+  {
+   "text": "Repite el comienzo hasta que deje de asustarte.",
+   "category": "DISCIPLINA",
+   "question": false
+  },
+  {
+   "text": "Cierra una puerta a la distracción antes de abrir el cuaderno.",
+   "category": "DISCIPLINA",
+   "question": false
+  },
+  {
+   "text": "El hábito más caro es empezar siempre de cero.",
+   "category": "DISCIPLINA",
+   "question": false
+  },
+  {
+   "text": "Ponle una hora a lo que llamas prioridad.",
+   "category": "DISCIPLINA",
+   "question": false
+  },
+  {
+   "text": "El progreso cabe en diez minutos bien defendidos.",
+   "category": "DISCIPLINA",
+   "question": false
+  },
+  {
+   "text": "Tu silencio también vota por lo que sigue ocurriendo.",
+   "category": "IMPACTO",
+   "question": false
+  },
+  {
+   "text": "La comodidad te está cobrando en oportunidades.",
+   "category": "IMPACTO",
+   "question": false
+  },
+  {
+   "text": "Un día vas a extrañar la fuerza que hoy desperdicias.",
+   "category": "IMPACTO",
+   "question": false
+  },
+  {
+   "text": "Mira el recibo antes de volver a comprar aprobación.",
+   "category": "IMPACTO",
+   "question": false
+  },
+  {
+   "text": "La mentira más eficaz lleva tu propia voz.",
+   "category": "IMPACTO",
+   "question": false
+  },
+  {
+   "text": "Vivir distraído sigue consumiendo años completos.",
+   "category": "IMPACTO",
+   "question": false
+  },
+  {
+   "text": "Tanto cuidar tu imagen y tan poco cuidar tu palabra.",
+   "category": "IMPACTO",
+   "question": false
+  },
+  {
+   "text": "El futuro ya empezó a descontar tus aplazamientos.",
+   "category": "IMPACTO",
+   "question": false
+  },
+  {
+   "text": "Otra temporada esperando permiso puede costarte el sueño entero.",
+   "category": "IMPACTO",
+   "question": false
+  },
+  {
+   "text": "El miedo aprendió a decir que todavía estás investigando.",
+   "category": "IMPACTO",
+   "question": false
+  },
+  {
+   "text": "Puedes tener razón y perder a quien necesitaba escucharte pedir perdón.",
+   "category": "IMPACTO",
+   "question": false
+  },
+  {
+   "text": "Cada promesa rota entrena a alguien para dudar de ti.",
+   "category": "IMPACTO",
+   "question": false
+  },
+  {
+   "text": "La puerta sigue abierta. Tu orgullo ocupa el paso.",
+   "category": "IMPACTO",
+   "question": false
+  },
+  {
+   "text": "De tanto evitar una conversación has construido una distancia.",
+   "category": "IMPACTO",
+   "question": false
+  },
+  {
+   "text": "Tu talento lleva meses esperando que aparezcas.",
+   "category": "IMPACTO",
+   "question": false
+  },
+  {
+   "text": "A veces llamas paz al precio de quedarte callado.",
+   "category": "IMPACTO",
+   "question": false
+  },
+  {
+   "text": "La vida que envidias también tiene mañanas incómodas.",
+   "category": "IMPACTO",
+   "question": false
+  },
+  {
+   "text": "Lo urgente de otros se alimenta de tus límites débiles.",
+   "category": "IMPACTO",
+   "question": false
+  },
+  {
+   "text": "El aplauso termina antes que las consecuencias.",
+   "category": "IMPACTO",
+   "question": false
+  },
+  {
+   "text": "Una disculpa repetida sin cambios se vuelve ruido.",
+   "category": "IMPACTO",
+   "question": false
+  },
+  {
+   "text": "Estás gastando tu única tarde de hoy.",
+   "category": "IMPACTO",
+   "question": false
+  },
+  {
+   "text": "La verdad que escondes decide cuánto puedes acercarte.",
+   "category": "IMPACTO",
+   "question": false
+  },
+  {
+   "text": "Hasta la jaula más bonita limita el vuelo.",
+   "category": "IMPACTO",
+   "question": false
+  },
+  {
+   "text": "Ya sabes cuánto cuesta seguir igual.",
+   "category": "IMPACTO",
+   "question": false
+  },
+  {
+   "text": "El calendario acepta cualquier excusa y avanza.",
+   "category": "IMPACTO",
+   "question": false
+  },
+  {
+   "text": "Tu respuesta sigue en tus manos después de la ofensa.",
+   "category": "ESTOICISMO",
+   "question": false
+  },
+  {
+   "text": "Puedes soltar el veredicto ajeno sin abandonar tu causa.",
+   "category": "ESTOICISMO",
+   "question": false
+  },
+  {
+   "text": "Una respiración a tiempo le quita el mando a la rabia.",
+   "category": "ESTOICISMO",
+   "question": false
+  },
+  {
+   "text": "Cuida el timón incluso cuando el puerto cambie.",
+   "category": "ESTOICISMO",
+   "question": false
+  },
+  {
+   "text": "La espera también permite ejercitar el carácter.",
+   "category": "ESTOICISMO",
+   "question": false
+  },
+  {
+   "text": "Sufres dos tormentas cuando ensayas la que aún no llega.",
+   "category": "ESTOICISMO",
+   "question": false
+  },
+  {
+   "text": "Distingue el golpe de la historia que le agregaste.",
+   "category": "ESTOICISMO",
+   "question": false
+  },
+  {
+   "text": "El azar reparte circunstancias. Tú practicas respuestas.",
+   "category": "ESTOICISMO",
+   "question": false
+  },
+  {
+   "text": "Lo perdido merece duelo y lo presente merece atención.",
+   "category": "ESTOICISMO",
+   "question": false
+  },
+  {
+   "text": "Entrena la calma mientras el día está despejado.",
+   "category": "ESTOICISMO",
+   "question": false
+  },
+  {
+   "text": "La provocación caduca si la dejas sin respuesta.",
+   "category": "ESTOICISMO",
+   "question": false
+  },
+  {
+   "text": "Tu deber de hoy termina donde empieza la voluntad ajena.",
+   "category": "ESTOICISMO",
+   "question": false
+  },
+  {
+   "text": "La paciencia tiene músculos que sólo se ejercitan esperando.",
+   "category": "ESTOICISMO",
+   "question": false
+  },
+  {
+   "text": "Decide qué harías si el resultado siguiera siendo incierto.",
+   "category": "ESTOICISMO",
+   "question": false
+  },
+  {
+   "text": "Una crítica puede herir y contener una pista útil.",
+   "category": "ESTOICISMO",
+   "question": false
+  },
+  {
+   "text": "La serenidad también puede hablar con firmeza.",
+   "category": "ESTOICISMO",
+   "question": false
+  },
+  {
+   "text": "El límite del tiempo vuelve precioso este minuto.",
+   "category": "ESTOICISMO",
+   "question": false
+  },
+  {
+   "text": "Deja que el error termine al aprender la lección.",
+   "category": "ESTOICISMO",
+   "question": false
+  },
+  {
+   "text": "Al perder una ventaja descubres qué habilidades eran tuyas.",
+   "category": "ESTOICISMO",
+   "question": false
+  },
+  {
+   "text": "Cambia de plan sin entregar tus principios.",
+   "category": "ESTOICISMO",
+   "question": false
+  },
+  {
+   "text": "Hay victorias que consisten en irse a tiempo.",
+   "category": "ESTOICISMO",
+   "question": false
+  },
+  {
+   "text": "La fortuna puede quitarte el escenario y dejarte la voz.",
+   "category": "ESTOICISMO",
+   "question": false
+  },
+  {
+   "text": "El carácter se oye en tu tono bajo presión.",
+   "category": "ESTOICISMO",
+   "question": false
+  },
+  {
+   "text": "Acepta el clima y elige tu abrigo.",
+   "category": "ESTOICISMO",
+   "question": false
+  },
+  {
+   "text": "Queda una libertad pequeña incluso en un día estrecho.",
+   "category": "ESTOICISMO",
+   "question": false
+  },
+  {
+   "text": "Elige una dirección antes de aumentar la velocidad.",
+   "category": "PROPOSITO",
+   "question": false
+  },
+  {
+   "text": "Tus prioridades necesitan espacio vacío alrededor.",
+   "category": "PROPOSITO",
+   "question": false
+  },
+  {
+   "text": "Una meta prestada pesa el doble al subir.",
+   "category": "PROPOSITO",
+   "question": false
+  },
+  {
+   "text": "La vocación también vive en trabajos que nadie fotografía.",
+   "category": "PROPOSITO",
+   "question": false
+  },
+  {
+   "text": "Reserva tu mejor energía para aquello que da sentido al cansancio.",
+   "category": "PROPOSITO",
+   "question": false
+  },
+  {
+   "text": "El camino se aclara cuando ayudas a alguien concreto.",
+   "category": "PROPOSITO",
+   "question": false
+  },
+  {
+   "text": "Prueba tu sueño durante una tarde de trabajo real.",
+   "category": "PROPOSITO",
+   "question": false
+  },
+  {
+   "text": "Deja sitio en la semana para la persona que quieres ser.",
+   "category": "PROPOSITO",
+   "question": false
+  },
+  {
+   "text": "Una decisión vale por las renuncias que sostiene.",
+   "category": "PROPOSITO",
+   "question": false
+  },
+  {
+   "text": "La dirección puede cambiar sin invalidar los pasos dados.",
+   "category": "PROPOSITO",
+   "question": false
+  },
+  {
+   "text": "Construye algo que seguirías cuidando sin público.",
+   "category": "PROPOSITO",
+   "question": false
+  },
+  {
+   "text": "Busca el problema por el que aceptarías madrugar.",
+   "category": "PROPOSITO",
+   "question": false
+  },
+  {
+   "text": "Escribe qué significa suficiente antes de salir a perseguir más.",
+   "category": "PROPOSITO",
+   "question": false
+  },
+  {
+   "text": "Hay proyectos que merecen una despedida honesta.",
+   "category": "PROPOSITO",
+   "question": false
+  },
+  {
+   "text": "Tu brújula necesita silencio para hacerse escuchar.",
+   "category": "PROPOSITO",
+   "question": false
+  },
+  {
+   "text": "Lo importante suele llegar sin recordatorio.",
+   "category": "PROPOSITO",
+   "question": false
+  },
+  {
+   "text": "La ambición también necesita una definición de hogar.",
+   "category": "PROPOSITO",
+   "question": false
+  },
+  {
+   "text": "Pide consejo a quien conozca el costo del viaje.",
+   "category": "PROPOSITO",
+   "question": false
+  },
+  {
+   "text": "El propósito se reconoce en un martes común.",
+   "category": "PROPOSITO",
+   "question": false
+  },
+  {
+   "text": "Una meta sin espacio en la agenda vive de prestado.",
+   "category": "PROPOSITO",
+   "question": false
+  },
+  {
+   "text": "Haz que tu trabajo le alivie el día a alguien.",
+   "category": "PROPOSITO",
+   "question": false
+  },
+  {
+   "text": "El destino cambia cuando dejas de competir en carreras ajenas.",
+   "category": "PROPOSITO",
+   "question": false
+  },
+  {
+   "text": "Aprende a elegir incluso entre dos cosas buenas.",
+   "category": "PROPOSITO",
+   "question": false
+  },
+  {
+   "text": "Tu legado empieza en cómo tratas a quien interrumpe.",
+   "category": "PROPOSITO",
+   "question": false
+  },
+  {
+   "text": "Las raíces crecen mucho antes de que alguien vea sombra.",
+   "category": "PROPOSITO",
+   "question": false
+  },
+  {
+   "text": "Alguna vez pediste una parte de este día ordinario.",
+   "category": "GRATITUD",
+   "question": false
+  },
+  {
+   "text": "Agradece en voz alta mientras puedan escucharte.",
+   "category": "GRATITUD",
+   "question": false
+  },
+  {
+   "text": "El agua de esta mañana recorrió manos que nunca conocerás.",
+   "category": "GRATITUD",
+   "question": false
+  },
+  {
+   "text": "Nombra a quien hizo más ligero tu último tramo.",
+   "category": "GRATITUD",
+   "question": false
+  },
+  {
+   "text": "Una mesa compartida también es riqueza.",
+   "category": "GRATITUD",
+   "question": false
+  },
+  {
+   "text": "Hoy puedes devolver un poco del cuidado que recibiste.",
+   "category": "GRATITUD",
+   "question": false
+  },
+  {
+   "text": "Presta atención al cuerpo que te trajo hasta aquí.",
+   "category": "GRATITUD",
+   "question": false
+  },
+  {
+   "text": "La prisa vuelve invisible el trabajo de los demás.",
+   "category": "GRATITUD",
+   "question": false
+  },
+  {
+   "text": "Cuenta también las veces que alguien decidió quedarse.",
+   "category": "GRATITUD",
+   "question": false
+  },
+  {
+   "text": "La gratitud aprende nombres propios.",
+   "category": "GRATITUD",
+   "question": false
+  },
+  {
+   "text": "Todavía hay una primera vez escondida en tu rutina.",
+   "category": "GRATITUD",
+   "question": false
+  },
+  {
+   "text": "Una carta breve puede llegar a tiempo.",
+   "category": "GRATITUD",
+   "question": false
+  },
+  {
+   "text": "Celebra la dificultad que ya sabes resolver.",
+   "category": "GRATITUD",
+   "question": false
+  },
+  {
+   "text": "La alegría crece cuando le das una hora sin interrupciones.",
+   "category": "GRATITUD",
+   "question": false
+  },
+  {
+   "text": "Mira de nuevo el paisaje de tu camino habitual.",
+   "category": "GRATITUD",
+   "question": false
+  },
+  {
+   "text": "Agradecer el presente deja fuerzas para cambiarlo.",
+   "category": "GRATITUD",
+   "question": false
+  },
+  {
+   "text": "Tu comida tiene una historia más larga que tu hambre.",
+   "category": "GRATITUD",
+   "question": false
+  },
+  {
+   "text": "Hay personas que te prestaron confianza cuando faltaba la tuya.",
+   "category": "GRATITUD",
+   "question": false
+  },
+  {
+   "text": "La abundancia también se mide en llamadas que puedes hacer.",
+   "category": "GRATITUD",
+   "question": false
+  },
+  {
+   "text": "Recuerda la primera noche que dormiste en paz.",
+   "category": "GRATITUD",
+   "question": false
+  },
+  {
+   "text": "Un favor recordado puede convertirse en otro.",
+   "category": "GRATITUD",
+   "question": false
+  },
+  {
+   "text": "El día común es un lujo frágil.",
+   "category": "GRATITUD",
+   "question": false
+  },
+  {
+   "text": "A veces el regalo es tener con quién guardar silencio.",
+   "category": "GRATITUD",
+   "question": false
+  },
+  {
+   "text": "Reconoce la mano que sostuvo la escalera.",
+   "category": "GRATITUD",
+   "question": false
+  },
+  {
+   "text": "Cuida hoy lo que lamentarías perder mañana.",
+   "category": "GRATITUD",
+   "question": false
+  },
+  {
+   "text": "Escucha la frase entera antes de preparar tu defensa.",
+   "category": "SABIDURIA",
+   "question": false
+  },
+  {
+   "text": "Tu primera explicación suele favorecerte demasiado.",
+   "category": "SABIDURIA",
+   "question": false
+  },
+  {
+   "text": "Una pregunta precisa ahorra semanas de esfuerzo.",
+   "category": "SABIDURIA",
+   "question": false
+  },
+  {
+   "text": "Lee dos veces aquello que confirma tus prejuicios.",
+   "category": "SABIDURIA",
+   "question": false
+  },
+  {
+   "text": "Aprender exige tolerar un rato de torpeza.",
+   "category": "SABIDURIA",
+   "question": false
+  },
+  {
+   "text": "El consejo más valioso suele traer una tarea.",
+   "category": "SABIDURIA",
+   "question": false
+  },
+  {
+   "text": "Dale a tu opinión una oportunidad de cambiar.",
+   "category": "SABIDURIA",
+   "question": false
+  },
+  {
+   "text": "Una decisión cansada puede esperar al desayuno.",
+   "category": "SABIDURIA",
+   "question": false
+  },
+  {
+   "text": "La claridad se prueba explicando con palabras sencillas.",
+   "category": "SABIDURIA",
+   "question": false
+  },
+  {
+   "text": "Tu memoria también edita los hechos.",
+   "category": "SABIDURIA",
+   "question": false
+  },
+  {
+   "text": "Pregunta qué falta antes de defender lo que sobra.",
+   "category": "SABIDURIA",
+   "question": false
+  },
+  {
+   "text": "El ejemplo enseña incluso durante tus descansos.",
+   "category": "SABIDURIA",
+   "question": false
+  },
+  {
+   "text": "Una duda bien cuidada protege de certezas caras.",
+   "category": "SABIDURIA",
+   "question": false
+  },
+  {
+   "text": "La experiencia necesita reflexión para convertirse en criterio.",
+   "category": "SABIDURIA",
+   "question": false
+  },
+  {
+   "text": "Respeta el tiempo de quien te enseña practicando.",
+   "category": "SABIDURIA",
+   "question": false
+  },
+  {
+   "text": "Comparar resultados sin conocer los costos confunde.",
+   "category": "SABIDURIA",
+   "question": false
+  },
+  {
+   "text": "La confianza se repara con hechos pequeños y previsibles.",
+   "category": "SABIDURIA",
+   "question": false
+  },
+  {
+   "text": "Pon a prueba tu idea favorita primero.",
+   "category": "SABIDURIA",
+   "question": false
+  },
+  {
+   "text": "El precio bajo también merece preguntas.",
+   "category": "SABIDURIA",
+   "question": false
+  },
+  {
+   "text": "Para entender una elección, averigua qué alternativas había.",
+   "category": "SABIDURIA",
+   "question": false
+  },
+  {
+   "text": "Las palabras suaves pueden sostener verdades difíciles.",
+   "category": "SABIDURIA",
+   "question": false
+  },
+  {
+   "text": "Hay errores que sólo aparecen al mirar en conjunto.",
+   "category": "SABIDURIA",
+   "question": false
+  },
+  {
+   "text": "Aprende el nombre de aquello que temes.",
+   "category": "SABIDURIA",
+   "question": false
+  },
+  {
+   "text": "Explica tus límites antes de convertirlos en reproches.",
+   "category": "SABIDURIA",
+   "question": false
+  },
+  {
+   "text": "La atención es la primera forma de respeto.",
+   "category": "SABIDURIA",
+   "question": false
+  },
+  {
+   "text": "¿Qué parte de tu día defenderías delante de tu yo de diez años?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿A quién intentas impresionar con una vida que te agota?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué prometiste en enero que hoy te da vergüenza recordar?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Cuánto tiempo llevas llamando temporal a esto?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué conversación evitas cada vez que desbloqueas el teléfono?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Quién paga el costo de tu impuntualidad?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué te asusta más de intentarlo en serio?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿En qué gastaste ayer tu mejor hora?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué has hecho esta semana para merecer tu propia confianza?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿A quién culpas cuando te toca elegir?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué parte de tu cansancio viene de fingir?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Confiarías en alguien que cumple tanto como tú?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué diría tu historial de búsquedas sobre tus prioridades?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿A quién le debes una disculpa sin explicaciones?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué excusa ya aprendieron de memoria los que te quieren?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué ganarías al admitir que te equivocaste?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿En qué te conviertes cuando nadie puede corregirte?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Cuándo cambiaste de opinión por última vez?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué estás comprando para evitar sentir?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Cuánto vale para ti una tarde con tu familia?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿A quién tratas peor desde que te va mejor?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿De qué te sirve ganar esta discusión?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué verdad cambiaría tus planes si la tomaras en serio?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Dónde escondes la envidia bajo una crítica?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué harías con esta hora si ya hubieras descansado?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué miedo tiene acceso a tu calendario?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Quién necesita que hoy llegues sobrio de distracciones?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué proyecto murió esperando condiciones perfectas?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿A qué renuncias cada vez que dices sí por compromiso?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué consejo das sin atreverte a seguirlo?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Cuántas veces confundiste leer sobre algo con practicarlo?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué límite debiste poner hace seis meses?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué forma tiene tu cobardía cuando parece prudencia?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿A quién escuchas sólo para encontrarle un error?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué hábito defenderías si tu hijo lo copiara?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿En qué momento decidiste que ya era tarde?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué has dejado de preguntar por miedo a parecer torpe?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Cuál fue la última promesa que cumpliste en secreto?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿A quién necesitas perdonar para dejar de ensayar discusiones?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué trabajo real hay detrás de tu lista de tareas?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué parte de tu problema te conviene conservar?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Cuántos días como ayer quieres repetir?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué harías si el éxito quedara en privado?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué te cuesta cada noche ese último vídeo?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿A quién estás castigando con tu silencio?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué cambió después de tu última disculpa?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué puerta mantienes abierta por orgullo?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Cuándo ayudaste sin llevar la cuenta?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué has confundido con amor por miedo a estar solo?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Dónde estarías si practicaras tanto como planeas?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Te gustaría recibir la atención que ofreces?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué estás dejando para una versión imaginaria de ti?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿A qué le dedicas dinero pero le niegas tiempo?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué perderías al dejar de tener siempre la razón?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿A quién ya das por sentado?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué haces al primer minuto de frustración?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿De qué te escondes al llenar cada silencio?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué sacrificio de otro sostiene tu comodidad?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué intento abandonaste al dejar de recibir elogios?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Cuándo pediste ayuda antes de estallar?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué prueba aceptarías para cambiar de postura?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué te enseña tu extracto bancario sobre tus valores?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿A quién le estás pidiendo que adivine tus necesidades?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué cambiaría si mañana tuvieras que rendir cuentas?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Cuál de tus metas nació de una comparación?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿En qué fallaste hoy pudiendo elegir mejor?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué te estás negando a aprender de esa crítica?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Cuánto de tu agenda elegiste tú?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué persona recibe siempre tus sobras de energía?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Dónde te estás conformando con aparentar progreso?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué pasó la última vez que seguiste ese impulso?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿A qué edad piensas empezar a cuidar tu cuerpo?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué frase usas para cerrar una conversación incómoda?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿A quién admiras en público y desatiendes en casa?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué harías distinto si contaras tus semanas restantes?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué pequeña mentira exige hoy otra más grande?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿A quién pedirías perdón si supieras que te escuchará?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué vas a terminar antes de abrir otra pestaña?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿En qué momento el descanso se volvió evasión?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué respuesta ya conoces y sigues buscando?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿A quién le diste poder para definir tu valor?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué tarea cabe en el tiempo que llevas quejándote?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué te impide llamar hoy a esa persona?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué ejemplo diste la última vez que perdiste?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Dónde necesitas paciencia y estás usando fuerza?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué guardas por miedo a que otro lo haga mejor?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué idea abandonaste sólo porque se rieron?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Cuándo fue la última vez que cumpliste contigo primero?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué tendrías que admitir para empezar de nuevo?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué acto de fe llevas meses posponiendo?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿A quién podrías servir sin publicar una foto?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué agradeciste ayer con una acción concreta?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué herida usas como permiso para herir?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿En qué área de tu vida falta una decisión clara?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué estás enseñando con tu manera de esperar?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Quién serías sin el cargo que tanto proteges?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué responsabilidad sigue intacta después de tus explicaciones?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué merece los próximos veinte minutos de tu vida?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué harás al cerrar esta pantalla?",
+   "category": "IMPACTO",
+   "question": true
+  },
+  {
+   "text": "¿Qué respuesta de este diario ya exige una acción?",
+   "category": "IMPACTO",
+   "question": true
+  }
+ ]
+}
